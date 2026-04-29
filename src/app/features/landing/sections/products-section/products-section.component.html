@@ -1,0 +1,28 @@
+<section id="productos" class="container km-section">
+  <div class="d-flex align-items-end justify-content-between gap-3 mb-4">
+    <div>
+      <h2 class="fw-bold mb-2">Productos destacados</h2>
+      <p class="text-secondary mb-0">Paquetes listos para lanzar y vender con una estética consistente.</p>
+    </div>
+    <a class="btn btn-outline-primary d-none d-md-inline-flex" routerLink="/precios">
+      <i class="bi bi-bag-check me-1"></i>
+      Ver planes
+    </a>
+  </div>
+
+  <div class="row g-3 g-lg-4">
+    <div class="col-12 col-md-6 col-lg-4" *ngFor="let p of products">
+      <div class="km-card h-100 p-4">
+        <img class="img-fluid mb-3" [src]="p.imageSrc" [alt]="p.imageAlt" />
+        <h3 class="h5 fw-bold mb-2">{{ p.title }}</h3>
+        <p class="text-secondary mb-3">{{ p.description }}</p>
+        <ul class="list-unstyled small mb-0">
+          <li class="mb-2" *ngFor="let b of p.bullets">
+            <i class="bi bi-check2-circle text-primary me-2"></i>{{ b }}
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+

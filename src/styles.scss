@@ -1,0 +1,91 @@
+:root {
+  --km-font-sans: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --km-font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+
+  --km-ink: #0f172a;
+  --km-muted: #475569;
+  --km-border: rgba(15, 23, 42, 0.12);
+  --km-surface: #ffffff;
+  --km-surface-2: #f8fafc;
+  --km-accent: #1d4ed8;
+  --km-accent-2: #0ea5e9;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  font-family: var(--km-font-body);
+  color: var(--km-ink);
+  background: radial-gradient(1200px 600px at 10% 10%, rgba(14, 165, 233, 0.12), transparent 60%),
+    radial-gradient(900px 500px at 90% 0%, rgba(29, 78, 216, 0.12), transparent 55%),
+    var(--km-surface-2);
+}
+
+h1,
+h2,
+h3,
+.km-heading {
+  font-family: var(--km-font-sans);
+  letter-spacing: -0.02em;
+}
+
+.km-section {
+  padding-block: clamp(3rem, 4vw, 5rem);
+}
+
+#inicio,
+#productos,
+#servicios,
+#multimedia,
+#precios,
+#contacto {
+  scroll-margin-top: 5.75rem;
+}
+
+@media (max-width: 991.98px) {
+  #inicio,
+  #productos,
+  #servicios,
+  #multimedia,
+  #precios,
+  #contacto {
+    scroll-margin-top: 5.25rem;
+  }
+}
+
+.km-card {
+  border: 1px solid var(--km-border);
+  border-radius: 1rem;
+  background: var(--km-surface);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+.km-hero {
+  background: linear-gradient(135deg, rgba(29, 78, 216, 0.12), rgba(14, 165, 233, 0.12));
+  border: 1px solid var(--km-border);
+  border-radius: 1.25rem;
+}
+
+.km-badge {
+  border: 1px solid rgba(29, 78, 216, 0.25);
+  background: rgba(29, 78, 216, 0.08);
+  color: #1e40af;
+}
+
+.km-icon-bubble {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, rgba(29, 78, 216, 0.14), rgba(14, 165, 233, 0.14));
+  border: 1px solid rgba(15, 23, 42, 0.12);
+}
+
+.km-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(15, 23, 42, 0.16), transparent);
+}

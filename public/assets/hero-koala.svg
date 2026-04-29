@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-label="Ilustración koala y métricas">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d4ed8" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#0ea5e9" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d4ed8"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="880" height="400" rx="28" fill="url(#bg)" stroke="rgba(15,23,42,0.12)" stroke-width="2"/>
+
+  <!-- Simple dashboard -->
+  <g transform="translate(60 70)">
+    <rect x="0" y="0" width="360" height="250" rx="18" fill="#ffffff" stroke="rgba(15,23,42,0.12)"/>
+    <rect x="24" y="22" width="150" height="16" rx="8" fill="rgba(15,23,42,0.12)"/>
+    <rect x="24" y="54" width="90" height="12" rx="6" fill="rgba(15,23,42,0.10)"/>
+
+    <g transform="translate(24 90)">
+      <rect x="0" y="0" width="312" height="130" rx="14" fill="rgba(15,23,42,0.04)" stroke="rgba(15,23,42,0.08)"/>
+      <path d="M20 105 L80 70 L130 86 L190 42 L250 58 L292 30" fill="none" stroke="url(#g)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="80" cy="70" r="6" fill="#1d4ed8"/>
+      <circle cx="190" cy="42" r="6" fill="#0ea5e9"/>
+      <circle cx="292" cy="30" r="6" fill="#1d4ed8"/>
+    </g>
+  </g>
+
+  <!-- Koala -->
+  <g transform="translate(520 68)">
+    <circle cx="80" cy="70" r="46" fill="#e2e8f0" stroke="rgba(15,23,42,0.12)" stroke-width="2"/>
+    <circle cx="200" cy="70" r="46" fill="#e2e8f0" stroke="rgba(15,23,42,0.12)" stroke-width="2"/>
+    <circle cx="140" cy="170" r="110" fill="#f8fafc" stroke="rgba(15,23,42,0.12)" stroke-width="2"/>
+    <ellipse cx="140" cy="182" rx="64" ry="52" fill="#e2e8f0" opacity="0.9"/>
+    <circle cx="106" cy="160" r="10" fill="#0f172a"/>
+    <circle cx="176" cy="160" r="10" fill="#0f172a"/>
+    <path d="M140 170c-16 0-28 12-28 26 0 14 12 26 28 26s28-12 28-26c0-14-12-26-28-26z" fill="#0f172a" opacity="0.9"/>
+    <path d="M122 220c6 10 34 10 40 0" fill="none" stroke="#0f172a" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+    <path d="M94 118c18-28 74-28 92 0" fill="none" stroke="rgba(29,78,216,0.35)" stroke-width="10" stroke-linecap="round"/>
+  </g>
+
+  <!-- Accent dots -->
+  <g fill="url(#g)" opacity="0.38">
+    <circle cx="820" cy="64" r="10"/>
+    <circle cx="790" cy="94" r="6"/>
+    <circle cx="842" cy="106" r="6"/>
+  </g>
+</svg>

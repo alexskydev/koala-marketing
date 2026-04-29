@@ -1,0 +1,52 @@
+<header class="fixed-top bg-white border-bottom shadow-sm">
+  <nav class="navbar navbar-expand-lg container py-3">
+    <a class="navbar-brand d-flex align-items-center gap-2" routerLink="/inicio">
+      <img src="assets/koala-mark.svg" alt="Koala Marketing" width="34" height="34" />
+      <span class="fw-semibold">Koala Marketing</span>
+    </a>
+
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#kmNav"
+      aria-controls="kmNav"
+      aria-expanded="false"
+      aria-label="Abrir menú"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div id="kmNav" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-lg-2">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/productos" routerLinkActive="active">Productos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/servicios" routerLinkActive="active">Servicios</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/multimedia" routerLinkActive="active">Multimedia</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/precios" routerLinkActive="active">Planes</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/contacto" routerLinkActive="active">Contacto</a>
+        </li>
+      </ul>
+
+      <div class="ms-lg-3 d-flex gap-2">
+        <a class="btn btn-outline-primary" routerLink="/contacto">
+          <i class="bi bi-chat-dots me-1"></i>
+          Agenda una llamada
+        </a>
+        <a class="btn btn-primary" routerLink="/precios">
+          <i class="bi bi-lightning-charge me-1"></i>
+          Ver planes
+        </a>
+      </div>
+    </div>
+  </nav>
+</header>
+

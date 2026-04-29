@@ -1,0 +1,15 @@
+:host {
+  display: block;
+}
+
+/* Offset for fixed navbar (height ≈ logo row + py-3 + border). */
+.km-navbar-spacer {
+  height: 5.75rem;
+}
+
+@media (max-width: 991.98px) {
+  .km-navbar-spacer {
+    height: 5.25rem;
+  }
+}
+
